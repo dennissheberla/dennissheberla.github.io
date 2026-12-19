@@ -306,3 +306,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid #00cdff; outline-offs
 @media (min-width: 992px) and (max-width: 1199.98px) {
   .navbar-nav > li > a { padding-left: 11px; padding-right: 11px; }
 }
+
+/* The header photo stays in place and the page slides over it.
+   Only where a mouse is used: phones and tablets handle a fixed background poorly. */
+@media (hover: hover) and (pointer: fine) {
+  .intro { background-attachment: fixed; background-position: center center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro { background-attachment: scroll; background-position: bottom center; }
+}
