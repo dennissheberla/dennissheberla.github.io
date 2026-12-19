@@ -1,0 +1,308 @@
+/* sheberla.com
+   Same design as the 2016 site (Grayscale / { Personal } theme), rewritten as one plain stylesheet.
+   Everything is served from this folder: no cookies, no analytics, no third-party requests. */
+
+@font-face { font-family: "Montserrat"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/montserrat-v7-latin-regular.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/montserrat-v7-latin-700.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/lora-v9-latin-regular.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 400; font-style: italic; font-display: swap; src: url("../fonts/lora-v9-latin-italic.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/lora-v9-latin-700.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 700; font-style: italic; font-display: swap; src: url("../fonts/lora-v9-latin-700italic.woff2") format("woff2"); }
+@font-face { font-family: "FontAwesome"; font-display: block; src: url("../fonts/fontawesome-webfont.woff2") format("woff2"); }
+@font-face { font-family: "Academicons"; font-display: block; src: url("../fonts/academicons.woff") format("woff"); }
+
+/* ---------- Base ---------- */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { width: 100%; height: 100%; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); }
+
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  font-family: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.42857143;
+  color: #fff;
+  background-color: #000;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.2);
+}
+
+h1, h2, h3, h4, h5, h6, .brand-heading, .spacer-h5 {
+  margin: 0 0 35px;
+  text-transform: uppercase;
+  font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  color: inherit;
+}
+h1 { font-size: 36px; }
+h2 { font-size: 30px; }
+h3 { font-size: 24px; }
+h4 { font-size: 18px; }
+h5, .spacer-h5 { font-size: 14px; }
+
+p { margin: 0 0 25px; font-size: 18px; line-height: 1.5; }
+@media (min-width: 768px) { p { margin: 0 0 35px; font-size: 20px; line-height: 1.6; } }
+
+a { color: #00cdff; text-decoration: none; background-color: transparent; transition: all 0.2s ease-in-out; }
+a:hover, a:focus { text-decoration: none; color: #007b99; }
+a:focus { outline: 5px auto -webkit-focus-ring-color; outline-offset: -2px; }
+
+b, strong { font-weight: 700; }
+img { vertical-align: middle; border: 0; }
+ul, ol { margin-top: 0; margin-bottom: 10px; }
+sub, sup { position: relative; font-size: 75%; line-height: 0; vertical-align: baseline; }
+sup { top: -0.5em; }
+sub { bottom: -0.25em; }
+
+::selection { text-shadow: none; background: rgba(255, 255, 255, 0.2); }
+img::selection { background: transparent; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+
+/* ---------- Grid ---------- */
+
+.container { margin-right: auto; margin-left: auto; padding-right: 15px; padding-left: 15px; }
+@media (min-width: 768px) { .container { width: 750px; } }
+@media (min-width: 992px) { .container { width: 970px; } }
+@media (min-width: 1200px) { .container { width: 1170px; } }
+
+.row { margin-right: -15px; margin-left: -15px; }
+.row::before, .row::after, .container::before, .container::after { content: " "; display: table; }
+.row::after, .container::after { clear: both; }
+
+.col { position: relative; min-height: 1px; padding-right: 15px; padding-left: 15px; }
+@media (min-width: 992px) { .col { float: left; width: 83.33333333%; margin-left: 8.33333333%; } }
+
+.text-center { text-align: center; }
+
+.list-inline { padding-left: 0; margin-left: -5px; list-style: none; }
+.list-inline > li { display: inline-block; padding-right: 5px; padding-left: 5px; }
+
+/* ---------- Icons ---------- */
+
+.fa, .ai { display: inline-block; font-style: normal; font-variant: normal; font-weight: normal; font-stretch: normal; font-size: inherit; line-height: 1; text-rendering: auto; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.fa { font-family: "FontAwesome"; }
+.ai { font-family: "Academicons"; }
+.fa-fw, .ai-fw { width: 1.28571429em; text-align: center; }
+.fa-bars::before { content: "\f0c9"; }
+.fa-linkedin::before { content: "\f0e1"; }
+.fa-twitter::before { content: "\f099"; }
+.fa-github::before { content: "\f09b"; }
+.fa-envelope::before { content: "\f0e0"; }
+.ai-google-scholar::before { content: "\e900"; }
+.ai-researchgate::before { content: "\e902"; }
+.ai-orcid::before { content: "\e906"; }
+
+/* ---------- Navigation ---------- */
+
+.navbar {
+  position: fixed; top: 0; right: 0; left: 0; z-index: 1030;
+  min-height: 50px;
+  margin-bottom: 0;
+  border: 0 solid transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: #000;
+  max-height: 100%;
+  overflow-y: auto;
+}
+.navbar a { color: #fff; text-shadow: 0 0 2px rgba(0, 0, 0, 0.8); }
+
+.navbar-header { margin-right: -15px; margin-left: -15px; }
+.navbar-header::after { content: " "; display: table; clear: both; }
+
+.navbar-brand { float: left; height: 50px; padding: 15px; font-size: 18px; font-weight: 700; line-height: 20px; }
+.navbar-brand:focus { outline: none; }
+
+.navbar-toggle {
+  position: relative; float: right;
+  margin: 8px 15px 8px 0; padding: 4px 6px;
+  font-size: 18px; line-height: 1.42857143; color: #fff;
+  background: transparent; border: 1px solid transparent; border-radius: 4px; cursor: pointer;
+}
+.navbar-toggle:focus, .navbar-toggle:active { outline: none; }
+
+.navbar-collapse {
+  display: none; clear: both;
+  margin-right: -15px; margin-left: -15px; padding-right: 15px; padding-left: 15px;
+  overflow-x: visible; max-height: 340px; overflow-y: auto;
+  border-top: 1px solid transparent;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+.navbar-collapse.in { display: block; }
+
+.navbar-nav { margin: 7.5px -15px; padding-left: 0; list-style: none; text-align: center; }
+.navbar-nav > li { position: relative; display: block; }
+.navbar-nav > li > a { position: relative; display: block; padding: 10px 15px; line-height: 20px; transition: background 0.3s ease-in-out; }
+.navbar-nav > li > a:hover, .navbar-nav > li > a:focus, .navbar-nav > li > a:active { outline: none; color: #fff; background-color: rgba(255, 255, 255, 0.3); }
+.navbar-nav > li.active > a, .navbar-nav > li.active > a:hover { outline: none; color: #fff; background-color: rgba(255, 255, 255, 0.3); }
+
+@media (min-width: 768px) {
+  .navbar { letter-spacing: 1px; }
+}
+
+/* Full menu bar, transparent over the photo until the page scrolls.
+   The original switched at 768px with three links; with five it needs 992px.
+   Below that the bar stays solid so the opened menu is always readable. */
+@media (min-width: 992px) {
+  .navbar {
+    padding: 20px 0;
+    border-bottom: none;
+    background: transparent;
+    transition: background 0.5s ease-in-out, padding 0.5s ease-in-out;
+  }
+  .navbar.top-nav-collapse { padding: 0; background: #000; border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
+  .navbar-header { float: left; margin-right: 0; margin-left: 0; }
+  .navbar-brand { margin-left: -15px; }
+  .navbar-toggle { display: none; }
+  .navbar-collapse { display: block; clear: none; float: right; width: auto; margin-right: -15px; margin-left: 0; max-height: none; overflow: visible; border-top: 0; box-shadow: none; }
+  .navbar-nav { float: left; margin: 0; }
+  .navbar-nav > li { float: left; }
+  .navbar-nav > li > a { padding-top: 15px; padding-bottom: 15px; }
+}
+
+/* ---------- Intro ---------- */
+
+.intro {
+  display: table;
+  width: 100%;
+  height: auto;
+  padding: 100px 0;
+  text-align: center;
+  color: #fff;
+  background: #000 url("../img/intro-bg.jpg") no-repeat bottom center scroll;
+  background-size: cover;
+}
+.intro .intro-body { display: table-cell; vertical-align: middle; }
+.intro .brand-heading { font-size: 40px; }
+.intro .intro-text { font-size: 18px; text-shadow: 1px 0 1px #000; }
+
+@media (min-width: 768px) {
+  .intro { height: 100%; padding: 0; }
+  .intro .brand-heading { font-size: 100px; }
+  .intro .intro-text { font-size: 26px; }
+}
+
+/* ---------- Sections ---------- */
+
+.content-section { margin-top: 100px; padding-top: 100px; }
+@media (min-width: 767px) { .content-section { margin-top: 125px; padding-top: 125px; } }
+
+.content-section img { display: block; max-width: 100%; height: auto; margin: 0 auto; border: 1px solid #fff; }
+.content-section ul, .content-section ol { text-align: center; margin: 0 0 25px; font-size: 18px; line-height: 1.5; list-style-position: inside; }
+
+/* Long DOIs, chemical names and addresses wrap instead of pushing the page sideways. */
+h2, h3, h4, p, li { overflow-wrap: break-word; }
+.bibliography h4 { overflow-wrap: anywhere; }
+
+/* On phones the numbered lists use the full width. */
+@media (max-width: 767px) { .content-section ol.bibliography { padding-left: 0; } }
+
+/* Experience: the date sits close to the entry it belongs to. */
+.content-section h4.entry-date { margin-bottom: 10px; }
+
+/* Sub-headings inside a section (granted patents, applications). */
+.content-section h3 { margin-top: 50px; font-size: 20px; }
+.content-section h2 + h3 { margin-top: 0; }
+
+/* ---------- Social buttons ---------- */
+
+ul.social-buttons li a {
+  display: block; width: 40px; height: 40px; border-radius: 100%;
+  font-size: 20px; line-height: 40px; outline: 0;
+  color: #00cdff; background-color: #222;
+  transition: all 0.3s;
+}
+ul.social-buttons li a:hover, ul.social-buttons li a:focus, ul.social-buttons li a:active { color: #222; background-color: #00a4cc; }
+
+ul.social-buttons-header li a {
+  display: block; width: 60px; height: 60px; border-radius: 100%;
+  font-size: 30px; line-height: 60px; outline: 0;
+  color: #fff; background-color: #222;
+  transition: all 0.3s;
+}
+ul.social-buttons-header li a:hover, ul.social-buttons-header li a:focus, ul.social-buttons-header li a:active { color: #222; background-color: #e6e6e6; }
+
+/* ---------- Timeline ---------- */
+
+.img-circle { border-radius: 50%; }
+.img-responsive { display: block; max-width: 100%; height: auto; }
+
+.timeline { position: relative; padding: 0; list-style: none; }
+.content-section ul.timeline { padding: 0; }
+.timeline::before { content: ""; position: absolute; top: 0; bottom: 0; left: 40px; width: 2px; margin-left: -1.5px; background-color: #f1f1f1; }
+.timeline > li { position: relative; margin-bottom: 50px; min-height: 50px; }
+.timeline > li::before, .timeline > li::after { content: " "; display: table; }
+.timeline > li::after { clear: both; }
+.timeline > li .timeline-panel { float: right; position: relative; width: 100%; padding: 0 20px 0 100px; text-align: left; }
+.timeline > li .timeline-image { z-index: 100; position: absolute; left: 0; width: 80px; height: 80px; margin-left: 0; border: 7px solid #f1f1f1; border-radius: 100%; text-align: center; color: #fff; background-color: #f1f1f1; }
+.img-me { z-index: 100; left: 0; width: 100px; height: 100px; margin-left: 0; border: 7px solid #f1f1f1; border-radius: 100%; text-align: center; color: #fff; background-color: #f1f1f1; }
+.timeline > li.timeline-inverted > .timeline-panel { float: right; padding: 0 20px 0 100px; text-align: left; }
+.timeline > li:last-child { margin-bottom: 0; }
+.timeline .timeline-heading h4 { margin-top: 0; color: inherit; }
+.timeline .timeline-body > p, .timeline .timeline-body > ul { margin-bottom: 0; }
+
+@media (min-width: 768px) {
+  .timeline::before { left: 50%; }
+  .timeline > li { margin-bottom: 100px; min-height: 100px; }
+  .timeline > li .timeline-panel { float: left; width: 41%; padding: 0 20px 20px 30px; text-align: right; }
+  .timeline > li .timeline-image { left: 50%; width: 100px; height: 100px; margin-left: -50px; }
+  .img-me { left: 50%; width: 150px; height: 150px; }
+  .timeline > li.timeline-inverted > .timeline-panel { float: right; padding: 0 30px 20px 20px; text-align: left; }
+}
+
+@media (min-width: 992px) {
+  .timeline > li { min-height: 150px; }
+  .timeline > li .timeline-panel { padding: 0 20px 20px; }
+  .timeline > li .timeline-image { width: 150px; height: 150px; margin-left: -75px; }
+  .img-me { width: 200px; height: 200px; }
+  .timeline > li.timeline-inverted > .timeline-panel { padding: 0 20px 20px; }
+}
+
+@media (min-width: 1200px) {
+  .timeline > li { min-height: 170px; }
+  .timeline > li .timeline-panel { padding: 0 20px 20px 100px; }
+  .timeline > li .timeline-image { width: 170px; height: 170px; margin-left: -85px; }
+  .timeline > li.timeline-inverted > .timeline-panel { padding: 0 100px 20px 20px; }
+}
+
+/* ---------- Footer ---------- */
+
+footer { padding: 50px 0; text-align: center; }
+footer p { margin: 0; }
+
+/* ---------- Error page ---------- */
+
+.error-page { padding-top: 150px; }
+
+/* ---------- Motion, print ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  .navbar, .intro, footer .social-buttons, .timeline-image { display: none !important; }
+  .content-section { margin: 0; padding: 20px 0 0; }
+  h2, h3, h4, p, li, span { color: #000 !important; }
+  a { color: #000; text-decoration: underline; }
+  .bibliography li, .timeline > li { break-inside: avoid; }
+  .timeline:before { display: none; }
+  .container, .col { width: auto !important; margin: 0 !important; }
+}
+
+/* Keyboard users see where they are. */
+a:focus-visible, button:focus-visible { outline: 2px solid #00cdff; outline-offset: 3px; }
+
+/* X logo, drawn in the page because the icon font predates it. Sized like the font icons. */
+.icon-x { display: inline-block; width: 1.28571em; height: 0.82em; fill: currentColor; vertical-align: -0.06em; }
+
+/* Six menu links: slightly tighter spacing where the page is 970px wide. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-nav > li > a { padding-left: 11px; padding-right: 11px; }
+}

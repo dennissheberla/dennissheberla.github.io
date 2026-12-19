@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.sheberla.com/sitemap.xml
+
+# Plain-text copy of the site for language models: https://www.sheberla.com/llms.txt

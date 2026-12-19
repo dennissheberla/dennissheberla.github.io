@@ -1,620 +1,421 @@
-
-<!-- Index Layout Start -->
-
 <!DOCTYPE html>
 <html lang="en">
-
-  
-<!-- HEAD Start -->
-
 <head>
-  
-
-
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pesonal website of Dennis Sheberla, PhD.">
-  <meta name="author" content="Dennis Sheberla">
-  <meta name="keywords" content="Sheberla, chemistry, supercapacitors, MOF, COF, DFT">
-  <link rel="canonical" href="/">
+  <!-- Privacy: this page loads nothing from other sites. The only script is js/site.js, which runs the menu. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <title>{ Dennis Sheberla }</title>
-
-  <!-- Bootstrap Core CSS -->
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
-
-  <!-- Custom CSS -->
-  <link href="/css/grayscale.css" rel="stylesheet">
-  
-  <link href="/css/timeline.css" rel="stylesheet">
-  
-
-  <!-- Custom Fonts -->
-  <link rel="stylesheet" href="/css/font-awesome.min.css">
-  <link rel="stylesheet" href="/css/academicons.min.css">
-  <link rel="stylesheet" href="/css/googlefonts.min.css">
-  <link rel="stylesheet" href="/css/rrssb.css" />
-  <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-  <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-  <![endif]-->
-  
-    <link rel="shortcut icon" type="image/x-icon" href="/img/favicon.ico">
-  
-
-  
-
-  
-
-
-
-  
-<!-- Chrome, Firefox OS and Opera -->
-<meta name="theme-color" content="#000000">
-<!-- Windows Phone -->
-<meta name="msapplication-navbutton-color" content="#000000">
-<!-- iOS Safari -->
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-
-
-  
-
-
-
+  <meta name="description" content="Personal website of Dennis Sheberla, PhD. Co-founder and CTO of Kebotix. Applied AI, molecular design and self-driving laboratories.">
+  <meta name="author" content="Dennis Sheberla">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://www.sheberla.com/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Dennis Sheberla, PhD">
+  <meta property="og:description" content="Co-founder and CTO of Kebotix. Applied AI, molecular design and self-driving laboratories.">
+  <meta property="og:url" content="https://www.sheberla.com/">
+  <meta property="og:image" content="https://www.sheberla.com/img/bf4s.png">
+  <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="preload" href="fonts/montserrat-v7-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-v9-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fontawesome-webfont.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/intro-bg.jpg" as="image">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><link rel="stylesheet" href="css/nojs.css"></noscript>
+  <!-- Plain data for search engines; it is not a program and nothing runs. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dennis Sheberla",
+    "honorificSuffix": "PhD",
+    "url": "https://www.sheberla.com/",
+    "jobTitle": "Co-founder and Chief Technology Officer",
+    "worksFor": { "@type": "Organization", "name": "Kebotix" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Technion - Israel Institute of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "The Open University of Israel" }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/sheberla",
+      "https://scholar.google.com/citations?user=frZArLsAAAAJ",
+      "https://orcid.org/0000-0002-5239-9151",
+      "https://www.researchgate.net/profile/Dennis_Sheberla",
+      "https://github.com/dennissheberla"
+    ]
+  }
+  </script>
 </head>
+<body id="page-top">
 
-<!-- HEAD End -->
-
-
-  <body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top"  data-offset="151">
-
-    
-<!-- Navigation Start -->
-
-<nav class="navbar navbar-custom navbar-fixed-top" role="navigation">
+<!-- Navigation -->
+<nav class="navbar">
   <div class="container">
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-main-collapse">
+      <button type="button" class="navbar-toggle" aria-label="Menu" aria-expanded="false">
         <i class="fa fa-bars"></i>
       </button>
-      
-        <a class="navbar-brand page-scroll" href="#page-top">
-      
-          <div>
-            
-              <img src="/img/black-lab-glass.ico" alt="">
-            
-            { Dennis Sheberla }
-          </div>
-        </a>
+      <a class="navbar-brand page-scroll" href="#page-top">
+        <div>
+          <img src="img/black-lab-glass.ico" alt="" width="16" height="16">
+          { Dennis Sheberla }
+        </div>
+      </a>
     </div>
-    <!-- Collect the nav links, forms, and other content for toggling -->
-    <div class="collapse navbar-collapse navbar-right navbar-main-collapse">
-      <ul class="nav navbar-nav">
-        
-
-          <!-- Scroll to section for each page in index -->
-          
-            <li>
-              <a class="page-scroll" href="#pub-list"> Publications </a>
-            </li>
-          
-            <li>
-              <a class="page-scroll" href="#timeline"> Education </a>
-            </li>
-          
-            <li>
-              <a class="page-scroll" href="#contact"> Contact </a>
-            </li>
-          
-
-        
+    <div class="navbar-collapse">
+      <ul class="navbar-nav">
+        <li><a class="page-scroll" href="#about"> About </a></li>
+        <li><a class="page-scroll" href="#experience"> Experience </a></li>
+        <li><a class="page-scroll" href="#pub-list"> Publications </a></li>
+        <li><a class="page-scroll" href="#patents"> Patents </a></li>
+        <li><a class="page-scroll" href="#timeline"> Education </a></li>
+        <li><a class="page-scroll" href="#contact"> Contact </a></li>
       </ul>
     </div>
   </div>
 </nav>
 
-<!-- Navigation End -->
-
-
-    
-<!-- Intro Start -->
-
+<!-- Intro -->
 <header class="intro">
   <div class="intro-body">
     <div class="container">
       <div class="row">
-          <div class="col-md-10 col-md-offset-1">
-            <h1 class="brand-heading">&nbsp;</h1>
-            <ul class="list-inline social-buttons-header">
-              
-                <li><a href="https://www.linkedin.com/in/sheberla"><i class="fa fa-linkedin fa-fw"></i></a></li>
-              
-                <li><a href="https://scholar.google.com/citations?hl=en&user=frZArLsAAAAJ"><i class="ai ai-google-scholar ai-fw"></i></a></li>
-              
-                <li><a href="https://www.researchgate.net/profile/Dennis_Sheberla"><i class="ai ai-researchgate ai-fw"></i></a></li>
-              
-                <li><a href="https://orcid.org/0000-0002-5239-9151"><i class="ai ai-orcid ai-fw"></i></a></li>
-              
-                <li><a href="https://twitter.com/dennissheberla"><i class="fa fa-twitter fa-fw"></i></a></li>
-              
-                <li><a href="https://github.com/dennissheberla"><i class="fa fa-github fa-fw"></i></a></li>
-              
-                <li><a href="mailto:dennis@sheberla.com"><i class="fa fa-envelope fa-fw"></i></a></li>
-              
-            </ul>
-            <h1 class="brand-heading">&nbsp;</h1>
-            <span class="intro-text"><!--
-If you want to have a static message in your intro layout, disable the dynamic-typing in the _config.yml and write here your text
--->
-</span>
-            <h5>&nbsp;</h5>
-            <a href="#pub-list" class="page-scroll">
-              <img class="img-me" src="/img/bf4s.png" alt="">
-            </a>
-          </div>
+        <div class="col">
+          <h1 class="sr-only">Dennis Sheberla, PhD</h1>
+          <div class="brand-heading" aria-hidden="true">&nbsp;</div>
+          <ul class="list-inline social-buttons-header">
+            <li><a href="https://www.linkedin.com/in/sheberla" rel="me noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin fa-fw"></i></a></li>
+            <li><a href="https://scholar.google.com/citations?hl=en&amp;user=frZArLsAAAAJ" rel="me noopener noreferrer" aria-label="Google Scholar"><i class="ai ai-google-scholar ai-fw"></i></a></li>
+            <li><a href="https://www.researchgate.net/profile/Dennis_Sheberla" rel="me noopener noreferrer" aria-label="ResearchGate"><i class="ai ai-researchgate ai-fw"></i></a></li>
+            <li><a href="https://orcid.org/0000-0002-5239-9151" rel="me noopener noreferrer" aria-label="ORCID"><i class="ai ai-orcid ai-fw"></i></a></li>
+            <li><a href="https://x.com/dennissheberla" rel="me noopener noreferrer" aria-label="X"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+            <li><a href="https://github.com/dennissheberla" rel="me noopener noreferrer" aria-label="GitHub"><i class="fa fa-github fa-fw"></i></a></li>
+            <li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#101;&#110;&#110;&#105;&#115;&#64;&#115;&#104;&#101;&#98;&#101;&#114;&#108;&#97;&#46;&#99;&#111;&#109;" aria-label="Email"><i class="fa fa-envelope fa-fw"></i></a></li>
+          </ul>
+          <div class="brand-heading" aria-hidden="true">&nbsp;</div>
+          <span class="intro-text"></span>
+          <div class="spacer-h5" aria-hidden="true">&nbsp;</div>
+          <a href="#about" class="page-scroll" aria-label="Continue">
+            <img class="img-me" src="img/bf4s.png" alt="" width="200" height="200">
+          </a>
         </div>
+      </div>
     </div>
   </div>
 </header>
 
-<!-- Intro End -->
+<!-- About -->
+<section id="about" class="container content-section text-center">
+  <div class="row">
+    <div class="col">
 
+      <h2>About</h2>
 
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-          
-<!-- Publication List Start -->
-<section id="pub-list" class="container content-section text-center">
-    <div class="row">
-      <div class="col-md-10 col-md-offset-1">
+      <p>I am a chemist and software engineer, and the co-founder and CTO of Kebotix, where we build self-driving laboratories and AI systems for small-molecule design, drug discovery and materials science.</p>
 
-        <h2 id="publications">Publications</h2>
+      <p>For more than 20 years I have combined computational chemistry, experiment and software: from physical organic chemistry at the Technion, through conducting polymers and metal&ndash;organic frameworks at Weizmann and MIT, to generative models for molecules at Harvard.</p>
 
-
-        <ol class="bibliography" reversed=""><li><span id="RN27">Sun, L.; Park, S. S.; Sheberla, D.; Dincă, M. Measuring and Reporting Electrical Conductivity in Metal–Organic Frameworks: Cd2(TTFTB) as a Case Study <i>Journal of the American Chemical Society</i> <b>2016</b>, <i>138</i> (44), 14772.</span>
-<h4><a href="https://dx.doi.org/10.1021/jacs.6b09345">DOI: 10.1021/jacs.6b09345</a></h4>
-
-
-</li>
-<li><span id="RN26">Sheberla, D.; Bachman, J. C.; Elias, J. S.; Sun, C.-J.; Shao-Horn, Y.; Dinca, M. Conductive MOF electrodes for stable supercapacitors with high areal capacitance <i>Nature Materials</i> <b>2016</b>, <i>Advance online publication</i>.</span>
-<h4><a href="https://dx.doi.org/10.1038/nmat4766">DOI: 10.1038/nmat4766</a></h4>
-
-
-</li>
-<li><span id="RN25">Miner, E. M.; Fukushima, T.; Sheberla, D.; Sun, L.; Surendranath, Y.; Dinca, M. Electrochemical oxygen reduction catalysed by Ni3(hexaiminotriphenylene)2 <i>Nature Communications</i> <b>2016</b>, <i>7</i>, 10942.</span>
-<h4><a href="https://dx.doi.org/10.1038/ncomms10942">DOI: 10.1038/ncomms10942</a></h4>
-
-
-</li>
-<li><span id="RN20">Campbell, M. G.; Sheberla, D.; Liu, S. F.; Swager, T. M.; Dincă, M. Cu3(hexaiminotriphenylene)2: An Electrically Conductive 2D Metal–Organic Framework for Chemiresistive Sensing <i>Angewandte Chemie International Edition</i> <b>2015</b>, <i>54</i> (14), 4349.</span>
-<h4><a href="https://dx.doi.org/10.1002/anie.201411854">DOI: 10.1002/anie.201411854</a></h4>
-
-
-</li>
-<li><span id="RN24">Kratish, Y.; Molev, G.; Kostenko, A.; Sheberla, D.; Tumanskii, B.; Botoshansky, M.; Shimada, S.; Bravo-Zhivotovskii, D.; Apeloig, Y. Activation of Homolytic Si-Zn and Si-Hg Bond Cleavage, Mediated by a Pt0 Complex, via Novel Pt-Zn and Pt-Hg Compounds <i>Angewandte Chemie International Edition</i> <b>2015</b>, <i>54</i> (40), 11817.</span>
-<h4><a href="https://dx.doi.org/10.1002/anie.201505805">DOI: 10.1002/anie.201505805</a></h4>
-
-
-</li>
-<li><span id="RN19">Sheberla, D.; Patra, S.; Wijsboom, Y. H.; Sharma, S.; Sheynin, Y.; Haj-Yahia, A.-E.; Barak, A. H.; Gidron, O.; Bendikov, M. Conducting polyfurans by electropolymerization of oligofurans <i>Chemical Science</i> <b>2015</b>, <i>6</i> (1), 360.</span>
-<h4><a href="https://dx.doi.org/10.1039/C4SC02664K">DOI: 10.1039/C4SC02664K</a></h4>
-
-
-</li>
-<li><span id="RN9">Jin, X.-H.; Sheberla, D.; Shimon, L. J. W.; Bendikov, M. Highly Coplanar Very Long Oligo(alkylfuran)s: A Conjugated System with Specific Head-To-Head Defect <i>Journal of the American Chemical Society</i> <b>2014</b>, <i>136</i> (6), 2592.</span>
-<h4><a href="https://dx.doi.org/10.1021/ja411842g">DOI: 10.1021/ja411842g</a></h4>
-
-
-</li>
-<li><span id="RN12">Sheberla, D.; Sun, L.; Blood-Forsythe, M. A.; Er, S.; Wade, C. R.; Brozek, C. K.; Aspuru-Guzik, A.; Dincă, M. High Electrical Conductivity in Ni3(2,3,6,7,10,11-hexaiminotriphenylene)2, a Semiconducting Metal–Organic Graphene Analogue <i>Journal of the American Chemical Society</i> <b>2014</b>, <i>136</i> (25), 8859.</span>
-<h4><a href="https://dx.doi.org/10.1021/ja502765n">DOI: 10.1021/ja502765n</a></h4>
-
-
-</li>
-<li><span id="RN14">Yuen, J. D.; Wang, M.; Fan, J.; Sheberla, D.; Kemei, M.; Banerji, N.; Scarongella, M.; Valouch, S.; Pho, T.; Kumar, R.; Chesnut, E. C.; Bendikov, M.; Wudl, F. Importance of unpaired electrons in organic electronics <i>Journal of Polymer Science Part A: Polymer Chemistry</i> <b>2014</b>.</span>
-<h4><a href="https://dx.doi.org/10.1002/pola.27321">DOI: 10.1002/pola.27321</a></h4>
-
-
-</li>
-<li><span id="RN7">Ferron, C. C.; Delgado, M. C. R.; Gidron, O.; Sharma, S.; Sheberla, D.; Sheynin, Y.; Bendikov, M.; Navarrete, J. T. L.; Hernandez, V. [small alpha]-Oligofurans show a sizeable extent of [small pi]-conjugation as probed by Raman spectroscopy <i>Chemical Communications</i> <b>2012</b>, <i>48</i> (53), 6732.</span>
-<h4><a href="https://dx.doi.org/10.1039/C2CC18144D">DOI: 10.1039/C2CC18144D</a></h4>
-
-
-</li>
-<li><span id="RN8">Sheberla, D.; Patra, S.; Sharma, S.; Bendikov, T.; Sheynin, Y.; Bendikov, M. Controlling Pt nanoparticle formation through SePt interactions on the electrode surface <i>Chemical Communications</i> <b>2012</b>, <i>48</i> (54), 6776.</span>
-<h4><a href="https://dx.doi.org/10.1039/C2CC30824J">DOI: 10.1039/C2CC30824J</a></h4>
-
-
-</li>
-<li><span id="RN6">Zade, S. S.; Zamoshchik, N.; Reddy, A. R.; Fridman-Marueli, G.; Sheberla, D.; Bendikov, M. Products and Mechanism of Acene Dimerization. A Computational Study <i>Journal of the American Chemical Society</i> <b>2011</b>, <i>133</i> (28), 10803.</span>
-<h4><a href="https://dx.doi.org/10.1021/ja106594v">DOI: 10.1021/ja106594v</a></h4>
-
-
-</li>
-<li><span id="RN3">Dobrovetsky, R.; Zborovsky, L.; Sheberla, D.; Botoshansky, M.; Bravo-Zhivotovskii, D.; Apeloig, Y. Isolation of Silenolates (R3Si)2Si=C(OLi)Ad with a Doubly Bonded Silicon Atom <i>Angewandte Chemie International Edition</i> <b>2010</b>, <i>49</i> (24), 4084.</span>
-<h4><a href="https://dx.doi.org/10.1002/anie.201001024">DOI: 10.1002/anie.201001024</a></h4>
-
-
-</li>
-<li><span id="RN5">Sheberla, D.; Tumanskii, B.; Bravo-Zhivotovskii, D.; Molev, G.; Molev, V.; Lee, V. Y.; Takanashi, K.; Sekiguchi, A.; Apeloig, Y. Electronic Structure of Bis(silyl)carbon-, Bis(silyl)silicon-, and Bis(silyl)germanium-Centered Radicals (R3Si)2XE• (E = C, Si, Ge; X = H, Re(CO)5, F): EPR and DFT Studies† <i>Organometallics</i> <b>2010</b>, <i>29</i> (21), 5596.</span>
-<h4><a href="https://dx.doi.org/10.1021/om100812b">DOI: 10.1021/om100812b</a></h4>
-
-
-</li>
-<li><span id="RN4">Sheberla, D.; Tumanskii, B.; Tomasik, A. C.; Mitra, A.; Hill, N. J.; West, R.; Apeloig, Y. Different electronic structure of phosphonyl radical adducts of N-heterocyclic carbenes, silylenes and germylenes: EPR spectroscopic study and DFT calculations <i>Chemical Science</i> <b>2010</b>, <i>1</i> (2), 234.</span>
-<h4><a href="https://dx.doi.org/10.1039/C0SC00143K">DOI: 10.1039/C0SC00143K</a></h4>
-
-
-</li>
-<li><span id="RN2">Molev, G.; Tumanskii, B.; Sheberla, D.; Botoshansky, M.; Bravo-Zhivotovskii, D.; Apeloig, Y. Isolable Photoreactive Polysilyl Radicals <i>Journal of the American Chemical Society</i> <b>2009</b>, <i>131</i> (33), 11698.</span>
-<h4><a href="https://dx.doi.org/10.1021/ja905097b">DOI: 10.1021/ja905097b</a></h4>
-
-
-</li>
-<li><span id="RN1">Tumanskii, B.; Sheberla, D.; Molev, G.; Apeloig, Y. Dual Character of Arduengo Carbene–Radical Adducts: Addition versus Coordination Product <i>Angewandte Chemie International Edition</i> <b>2007</b>, <i>46</i> (39), 7408.</span>
-<h4><a href="https://dx.doi.org/10.1002/anie.200702297">DOI: 10.1002/anie.200702297</a></h4>
-
-
-</li></ol>
-
-      </div>
     </div>
+  </div>
 </section>
 
-<!-- Publication List End -->
+<!-- Experience -->
+<section id="experience" class="container content-section text-center">
+  <div class="row">
+    <div class="col">
 
-        
-      
-        
-      
-        
-      
-        
-      
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-          
-<!-- Timeline Start -->
+      <h2>Experience</h2>
 
+      <h4 class="entry-date">2017 &ndash; present</h4>
+      <p><b>Co-founder and Chief Technology Officer</b>, Kebotix, Cambridge, MA<br>
+      Self-driving laboratories and AI products for molecular and materials discovery, including the ChemOS lab platform, the ReactionSage retrosynthesis platform and Coformer.ai.</p>
+
+      <h4 class="entry-date">2016 &ndash; 2018</h4>
+      <p><b>Postdoctoral Associate</b>, Harvard University, with Prof. Al&aacute;n Aspuru-Guzik<br>
+      Generative models for drug-like molecules and high-throughput virtual screening.</p>
+
+      <h4 class="entry-date">2013 &ndash; 2016</h4>
+      <p><b>Postdoctoral Associate</b>, Massachusetts Institute of Technology, with Prof. Mircea Dinc&#259;<br>
+      Electrically conductive 2D metal&ndash;organic frameworks and the first supercapacitor to use a MOF in place of conductive carbon.</p>
+
+      <h4 class="entry-date">2010 &ndash; 2013</h4>
+      <p><b>Postdoctoral Fellow</b>, Weizmann Institute of Science, with Prof. Michael Bendikov<br>
+      Stable, conductive polyfuran films with electro-optical switching.</p>
+
+      <h4 class="entry-date">2003 &ndash; 2010</h4>
+      <p><b>Graduate and Undergraduate Research</b>, Technion &ndash; Israel Institute of Technology, with Prof. Yitzhak Apeloig<br>
+      Stable polysilyl radicals, studied with density functional theory, EPR and X-ray crystallography.</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- Publications -->
+<section id="pub-list" class="container content-section text-center">
+  <div class="row">
+    <div class="col">
+
+      <h2 id="publications">Publications</h2>
+
+      <ol class="bibliography" reversed>
+<li><span>Elder, S.; Klumpp-Thomas, C.; Yasgar, A.; Travers, J.; Frebert, S.; Wilson, K. M.; Zakharov, A. V.; Dahlin, J. L.; Kreisbeck, C.; Sheberla, D.; Sittampalam, G. S.; Godfrey, A. G.; Simeonov, A.; Michael, S. Cross-Platform Bayesian Optimization System for Autonomous Biological Assay Development <i>SLAS Technology</i> <b>2021</b>, <i>26</i> (6), 579.</span>
+<h4><a href="https://doi.org/10.1177/24726303211053782" rel="noopener noreferrer">DOI: 10.1177/24726303211053782</a></h4>
+</li>
+<li><span>Perkinson, C. F.; Tabor, D. P.; Einzinger, M.; Sheberla, D.; Utzat, H.; Lin, T.-A.; Congreve, D. N.; Bawendi, M. G.; Aspuru-Guzik, A.; Baldo, M. A. Discovery of blue singlet exciton fission molecules via a high-throughput virtual screening and experimental approach <i>The Journal of Chemical Physics</i> <b>2019</b>, <i>151</i> (12).</span>
+<h4><a href="https://doi.org/10.1063/1.5114789" rel="noopener noreferrer">DOI: 10.1063/1.5114789</a></h4>
+</li>
+<li><span>Saikin, S. K.; Kreisbeck, C.; Sheberla, D.; Becker, J. S.; Aspuru-Guzik, A. Closed-loop discovery platform integration is needed for artificial intelligence to make an impact in drug discovery <i>Expert Opinion on Drug Discovery</i> <b>2019</b>, <i>14</i> (1), 1.</span>
+<h4><a href="https://doi.org/10.1080/17460441.2019.1546690" rel="noopener noreferrer">DOI: 10.1080/17460441.2019.1546690</a></h4>
+</li>
+<li><span>Tabor, D. P.; Roch, L. M.; Saikin, S. K.; Kreisbeck, C.; Sheberla, D.; Montoya, J. H.; Dwaraknath, S.; Aykol, M.; Ortiz, C.; Tribukait, H.; Amador-Bedolla, C.; Brabec, C. J.; Maruyama, B.; Persson, K. A.; Aspuru-Guzik, A. Accelerating the discovery of materials for clean energy in the era of smart automation <i>Nature Reviews Materials</i> <b>2018</b>, <i>3</i> (5), 5.</span>
+<h4><a href="https://doi.org/10.1038/s41578-018-0005-z" rel="noopener noreferrer">DOI: 10.1038/s41578-018-0005-z</a></h4>
+</li>
+<li><span>G&oacute;mez-Bombarelli, R.; Wei, J. N.; Duvenaud, D.; Hern&aacute;ndez-Lobato, J. M.; S&aacute;nchez-Lengeling, B.; Sheberla, D.; Aguilera-Iparraguirre, J.; Hirzel, T. D.; Adams, R. P.; Aspuru-Guzik, A. Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules <i>ACS Central Science</i> <b>2018</b>, <i>4</i> (2), 268.</span>
+<h4><a href="https://doi.org/10.1021/acscentsci.7b00572" rel="noopener noreferrer">DOI: 10.1021/acscentsci.7b00572</a></h4>
+</li>
+<li><span>Sun, L.; Liao, B.; Sheberla, D.; Kraemer, D.; Zhou, J.; Stach, E. A.; Zakharov, D.; Stavila, V.; Talin, A. A.; Ge, Y.; Allendorf, M. D.; Chen, G.; L&eacute;onard, F.; Dinc&#259;, M. A Microporous and Naturally Nanostructured Thermoelectric Metal&ndash;Organic Framework with Ultralow Thermal Conductivity <i>Joule</i> <b>2017</b>, <i>1</i> (1), 168.</span>
+<h4><a href="https://doi.org/10.1016/j.joule.2017.07.018" rel="noopener noreferrer">DOI: 10.1016/j.joule.2017.07.018</a></h4>
+</li>
+<li><span>Sheberla, D.; Bachman, J. C.; Elias, J. S.; Sun, C.-J.; Shao-Horn, Y.; Dinc&#259;, M. Conductive MOF electrodes for stable supercapacitors with high areal capacitance <i>Nature Materials</i> <b>2017</b>, <i>16</i> (2), 220.</span>
+<h4><a href="https://doi.org/10.1038/nmat4766" rel="noopener noreferrer">DOI: 10.1038/nmat4766</a></h4>
+</li>
+<li><span>Sun, L.; Park, S. S.; Sheberla, D.; Dinc&#259;, M. Measuring and Reporting Electrical Conductivity in Metal&ndash;Organic Frameworks: Cd<sub>2</sub>(TTFTB) as a Case Study <i>Journal of the American Chemical Society</i> <b>2016</b>, <i>138</i> (44), 14772.</span>
+<h4><a href="https://doi.org/10.1021/jacs.6b09345" rel="noopener noreferrer">DOI: 10.1021/jacs.6b09345</a></h4>
+</li>
+<li><span>Miner, E. M.; Fukushima, T.; Sheberla, D.; Sun, L.; Surendranath, Y.; Dinc&#259;, M. Electrochemical oxygen reduction catalysed by Ni<sub>3</sub>(hexaiminotriphenylene)<sub>2</sub> <i>Nature Communications</i> <b>2016</b>, <i>7</i>, 10942.</span>
+<h4><a href="https://doi.org/10.1038/ncomms10942" rel="noopener noreferrer">DOI: 10.1038/ncomms10942</a></h4>
+</li>
+<li><span>Campbell, M. G.; Sheberla, D.; Liu, S. F.; Swager, T. M.; Dinc&#259;, M. Cu<sub>3</sub>(hexaiminotriphenylene)<sub>2</sub>: An Electrically Conductive 2D Metal&ndash;Organic Framework for Chemiresistive Sensing <i>Angewandte Chemie International Edition</i> <b>2015</b>, <i>54</i> (14), 4349.</span>
+<h4><a href="https://doi.org/10.1002/anie.201411854" rel="noopener noreferrer">DOI: 10.1002/anie.201411854</a></h4>
+</li>
+<li><span>Kratish, Y.; Molev, G.; Kostenko, A.; Sheberla, D.; Tumanskii, B.; Botoshansky, M.; Shimada, S.; Bravo-Zhivotovskii, D.; Apeloig, Y. Activation of Homolytic Si&ndash;Zn and Si&ndash;Hg Bond Cleavage, Mediated by a Pt<sup>0</sup> Complex, via Novel Pt&ndash;Zn and Pt&ndash;Hg Compounds <i>Angewandte Chemie International Edition</i> <b>2015</b>, <i>54</i> (40), 11817.</span>
+<h4><a href="https://doi.org/10.1002/anie.201505805" rel="noopener noreferrer">DOI: 10.1002/anie.201505805</a></h4>
+</li>
+<li><span>Sheberla, D.; Patra, S.; Wijsboom, Y. H.; Sharma, S.; Sheynin, Y.; Haj-Yahia, A.-E.; Barak, A. H.; Gidron, O.; Bendikov, M. Conducting polyfurans by electropolymerization of oligofurans <i>Chemical Science</i> <b>2015</b>, <i>6</i> (1), 360.</span>
+<h4><a href="https://doi.org/10.1039/C4SC02664K" rel="noopener noreferrer">DOI: 10.1039/C4SC02664K</a></h4>
+</li>
+<li><span>Jin, X.-H.; Sheberla, D.; Shimon, L. J. W.; Bendikov, M. Highly Coplanar Very Long Oligo(alkylfuran)s: A Conjugated System with Specific Head-To-Head Defect <i>Journal of the American Chemical Society</i> <b>2014</b>, <i>136</i> (6), 2592.</span>
+<h4><a href="https://doi.org/10.1021/ja411842g" rel="noopener noreferrer">DOI: 10.1021/ja411842g</a></h4>
+</li>
+<li><span>Sheberla, D.; Sun, L.; Blood-Forsythe, M. A.; Er, S.; Wade, C. R.; Brozek, C. K.; Aspuru-Guzik, A.; Dinc&#259;, M. High Electrical Conductivity in Ni<sub>3</sub>(2,3,6,7,10,11-hexaiminotriphenylene)<sub>2</sub>, a Semiconducting Metal&ndash;Organic Graphene Analogue <i>Journal of the American Chemical Society</i> <b>2014</b>, <i>136</i> (25), 8859.</span>
+<h4><a href="https://doi.org/10.1021/ja502765n" rel="noopener noreferrer">DOI: 10.1021/ja502765n</a></h4>
+</li>
+<li><span>Yuen, J. D.; Wang, M.; Fan, J.; Sheberla, D.; Kemei, M.; Banerji, N.; Scarongella, M.; Valouch, S.; Pho, T.; Kumar, R.; Chesnut, E. C.; Bendikov, M.; Wudl, F. Importance of unpaired electrons in organic electronics <i>Journal of Polymer Science Part A: Polymer Chemistry</i> <b>2014</b>.</span>
+<h4><a href="https://doi.org/10.1002/pola.27321" rel="noopener noreferrer">DOI: 10.1002/pola.27321</a></h4>
+</li>
+<li><span>Ferr&oacute;n, C. C.; Delgado, M. C. R.; Gidron, O.; Sharma, S.; Sheberla, D.; Sheynin, Y.; Bendikov, M.; Navarrete, J. T. L.; Hern&aacute;ndez, V. &alpha;-Oligofurans show a sizeable extent of &pi;-conjugation as probed by Raman spectroscopy <i>Chemical Communications</i> <b>2012</b>, <i>48</i> (53), 6732.</span>
+<h4><a href="https://doi.org/10.1039/C2CC18144D" rel="noopener noreferrer">DOI: 10.1039/C2CC18144D</a></h4>
+</li>
+<li><span>Sheberla, D.; Patra, S.; Sharma, S.; Bendikov, T.; Sheynin, Y.; Bendikov, M. Controlling Pt nanoparticle formation through SePt interactions on the electrode surface <i>Chemical Communications</i> <b>2012</b>, <i>48</i> (54), 6776.</span>
+<h4><a href="https://doi.org/10.1039/C2CC30824J" rel="noopener noreferrer">DOI: 10.1039/C2CC30824J</a></h4>
+</li>
+<li><span>Zade, S. S.; Zamoshchik, N.; Reddy, A. R.; Fridman-Marueli, G.; Sheberla, D.; Bendikov, M. Products and Mechanism of Acene Dimerization. A Computational Study <i>Journal of the American Chemical Society</i> <b>2011</b>, <i>133</i> (28), 10803.</span>
+<h4><a href="https://doi.org/10.1021/ja106594v" rel="noopener noreferrer">DOI: 10.1021/ja106594v</a></h4>
+</li>
+<li><span>Dobrovetsky, R.; Zborovsky, L.; Sheberla, D.; Botoshansky, M.; Bravo-Zhivotovskii, D.; Apeloig, Y. Isolation of Silenolates (R<sub>3</sub>Si)<sub>2</sub>Si=C(OLi)Ad with a Doubly Bonded Silicon Atom <i>Angewandte Chemie International Edition</i> <b>2010</b>, <i>49</i> (24), 4084.</span>
+<h4><a href="https://doi.org/10.1002/anie.201001024" rel="noopener noreferrer">DOI: 10.1002/anie.201001024</a></h4>
+</li>
+<li><span>Sheberla, D.; Tumanskii, B.; Bravo-Zhivotovskii, D.; Molev, G.; Molev, V.; Lee, V. Y.; Takanashi, K.; Sekiguchi, A.; Apeloig, Y. Electronic Structure of Bis(silyl)carbon-, Bis(silyl)silicon-, and Bis(silyl)germanium-Centered Radicals (R<sub>3</sub>Si)<sub>2</sub>XE&bull; (E = C, Si, Ge; X = H, Re(CO)<sub>5</sub>, F): EPR and DFT Studies <i>Organometallics</i> <b>2010</b>, <i>29</i> (21), 5596.</span>
+<h4><a href="https://doi.org/10.1021/om100812b" rel="noopener noreferrer">DOI: 10.1021/om100812b</a></h4>
+</li>
+<li><span>Sheberla, D.; Tumanskii, B.; Tomasik, A. C.; Mitra, A.; Hill, N. J.; West, R.; Apeloig, Y. Different electronic structure of phosphonyl radical adducts of N-heterocyclic carbenes, silylenes and germylenes: EPR spectroscopic study and DFT calculations <i>Chemical Science</i> <b>2010</b>, <i>1</i> (2), 234.</span>
+<h4><a href="https://doi.org/10.1039/C0SC00143K" rel="noopener noreferrer">DOI: 10.1039/C0SC00143K</a></h4>
+</li>
+<li><span>Molev, G.; Tumanskii, B.; Sheberla, D.; Botoshansky, M.; Bravo-Zhivotovskii, D.; Apeloig, Y. Isolable Photoreactive Polysilyl Radicals <i>Journal of the American Chemical Society</i> <b>2009</b>, <i>131</i> (33), 11698.</span>
+<h4><a href="https://doi.org/10.1021/ja905097b" rel="noopener noreferrer">DOI: 10.1021/ja905097b</a></h4>
+</li>
+<li><span>Tumanskii, B.; Sheberla, D.; Molev, G.; Apeloig, Y. Dual Character of Arduengo Carbene&ndash;Radical Adducts: Addition versus Coordination Product <i>Angewandte Chemie International Edition</i> <b>2007</b>, <i>46</i> (39), 7408.</span>
+<h4><a href="https://doi.org/10.1002/anie.200702297" rel="noopener noreferrer">DOI: 10.1002/anie.200702297</a></h4>
+</li>
+      </ol>
+
+    </div>
+  </div>
+</section>
+
+<!-- Patents -->
+<section id="patents" class="container content-section text-center">
+  <div class="row">
+    <div class="col">
+
+      <h2>Patents</h2>
+
+      <h3>Granted</h3>
+
+      <ol class="bibliography" reversed>
+<li><span>Saykin, S.; Campbell, V.; Duhovic, S.; Wheeler, D. L.; Ryan, K.; Eldo, S. J.; Ricke, N. D. P.; Hu, Z.; Sheberla, D.; McDavid, J. Pyrazole compounds for organic light emitting diodes and other applications <i>US Patent</i> <b>2026</b>.</span>
+<h4><a href="https://patents.google.com/patent/US12757631B2/en" rel="noopener noreferrer">US 12,757,631 B2</a></h4>
+</li>
+<li><span>Sheberla, D.; Duhovic, S.; Eldo, S. J.; Ricke, N. D. P.; Masse, N. Y.; Saykin, S.; Dimitrov, T. Systems and methods for electrochromic molecules <i>US Patent</i> <b>2025</b>.</span>
+<h4><a href="https://patents.google.com/patent/US12486447B2/en" rel="noopener noreferrer">US 12,486,447 B2</a></h4>
+</li>
+<li><span>Dinc&#259;, M.; Sheberla, D.; Sun, L.; Wade, C. R.; Campbell, M. G. Compositions and methods comprising conductive metal organic frameworks and uses thereof <i>US Patent</i> <b>2023</b>.</span>
+<h4><a href="https://patents.google.com/patent/US11608350B2/en" rel="noopener noreferrer">US 11,608,350 B2</a></h4>
+</li>
+<li><span>Dinc&#259;, M.; Sheberla, D.; Sun, L.; Wade, C. R.; Campbell, M. G. Compositions and methods comprising conductive metal organic frameworks and uses thereof <i>US Patent</i> <b>2020</b>.</span>
+<h4><a href="https://patents.google.com/patent/US10822364B2/en" rel="noopener noreferrer">US 10,822,364 B2</a></h4>
+</li>
+<li><span>Dinc&#259;, M.; Sheberla, D.; Sun, L.; Wade, C. R.; Campbell, M. G. Compositions and methods comprising conductive metal organic frameworks and uses thereof <i>US Patent</i> <b>2019</b>.</span>
+<h4><a href="https://patents.google.com/patent/US10174063B2/en" rel="noopener noreferrer">US 10,174,063 B2</a></h4>
+</li>
+      </ol>
+
+      <h3>Applications</h3>
+
+      <ol class="bibliography" reversed>
+<li><span>Ferguson, J. T.; Saykin, S.; Sheberla, D.; Duhovic, S.; Kupgan, G.; Campbell, V.; Giustra, Z. X.; Eldo, S. J.; Wheeler, D. L. Pigments and related methods <i>US Patent Application</i> <b>2026</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20260265528A1/en" rel="noopener noreferrer">US 2026/0265528 A1</a></h4>
+</li>
+<li><span>Saykin, S.; Campbell, V.; Duhovic, S.; Wheeler, D. L.; Ryan, K.; Eldo, S. J.; Ricke, N. D. P.; Hu, Z.; Sheberla, D.; McDavid, J. Emitting materials for electroluminescent devices and other applications <i>US Patent Application</i> <b>2025</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20250294957A1/en" rel="noopener noreferrer">US 2025/0294957 A1</a></h4>
+</li>
+<li><span>Sheberla, D.; Ryan, K. Predicting molecule properties using graph neural network <i>US Patent Application</i> <b>2025</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20250061979A1/en" rel="noopener noreferrer">US 2025/0061979 A1</a></h4>
+</li>
+<li><span>Saykin, S.; Campbell, V.; Duhovic, S.; Wheeler, D. L.; Ryan, K.; Eldo, S. J.; Ricke, N. D. P.; Hu, Z.; Sheberla, D.; McDavid, J.; Dimitrov, T.; Mulholland, B.; Giustra, Z. X.; Kupgan, G. Organic colorants, including pigments and dyes, for plastics, inks, paints, coatings, and other applications <i>US Patent Application</i> <b>2025</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20250059387A1/en" rel="noopener noreferrer">US 2025/0059387 A1</a></h4>
+</li>
+<li><span>Sheberla, D.; Xu, H. Techniques for combined data and execution driven pipeline <i>US Patent Application</i> <b>2025</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20250045290A1/en" rel="noopener noreferrer">US 2025/0045290 A1</a></h4>
+</li>
+<li><span>Sheberla, D.; Duhovic, S.; Eldo, S. J.; Ricke, N. D. P.; Masse, N. Y.; Saykin, S.; Dimitrov, T. Electronic control of transmittance of visible and near-infrared radiation <i>US Patent Application</i> <b>2022</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20220403229A1/en" rel="noopener noreferrer">US 2022/0403229 A1</a></h4>
+</li>
+<li><span>Sheberla, D.; Kreisbeck, C.; Ryan, K.; Nyshadham, C.; Xu, H. Systems and methods for template-free reaction predictions <i>US Patent Application</i> <b>2022</b>.</span>
+<h4><a href="https://patents.google.com/patent/US20220230712A1/en" rel="noopener noreferrer">US 2022/0230712 A1</a></h4>
+</li>
+      </ol>
+
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
 <section id="timeline" class="container content-section text-center">
   <div class="row">
-    <div class="col-md-10 col-md-offset-1">
+    <div class="col">
 
       <h2 id="education">Education</h2>
 
-
       <ul class="timeline">
-
-        
-          
-          
-
-          <li class="
-          
-          ">
-            <div class="timeline-image">
-              <img class="img-circle img-responsive" src="/img/timeline/technion.png" alt="">
+        <li>
+          <div class="timeline-image">
+            <img class="img-circle img-responsive" src="img/timeline/quantic.png" alt="" width="156" height="156" loading="lazy">
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>2022</h4>
             </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>2011</h4>
-              </div>
-              <div class="timeline-body">
-                <p><strong>Ph.D. in Organic and Computational Chemistry</strong> from Technion – Israel Institute of Technology</p>
-
-              </div>
+            <div class="timeline-body">
+              <p><strong>Executive MBA</strong> from Quantic School of Business and Technology (<em>with honors</em>)</p>
             </div>
-          </li>
-        
-          
-          
-
-          <li class="
-          
-            timeline-inverted
-          
-          ">
-            <div class="timeline-image">
-              <img class="img-circle img-responsive" src="/img/timeline/openu.png" alt="">
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>2011</h4>
-              </div>
-              <div class="timeline-body">
-                <p><strong>Certificate (comparable to B.A.) in Computer Science</strong> from The Open University of Israel</p>
-
-              </div>
-            </div>
-          </li>
-        
-          
-          
-
-          <li class="
-          
-          ">
-            <div class="timeline-image">
-              <img class="img-circle img-responsive" src="/img/timeline/technion.png" alt="">
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>2005</h4>
-              </div>
-              <div class="timeline-body">
-                <p><strong>B.A. in Chemistry</strong> from Technion – Israel Institute of Technology (<em>Cum Laude</em>)</p>
-
-              </div>
-            </div>
-          </li>
-        
-          
-          
-
-          <li class="
-          
-            timeline-inverted
-          
-          ">
-            <div class="timeline-image">
-              <img class="img-circle img-responsive" src="/img/timeline/openu.png" alt="">
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>2003</h4>
-              </div>
-              <div class="timeline-body">
-                <p><strong>Practical Engineer in the Electronics of Computer Systems</strong> from Israel Open University (<em>with honor</em>)</p>
-
-              </div>
-            </div>
-          </li>
-        
-
+          </div>
+        </li>
         <li class="timeline-inverted">
           <div class="timeline-image">
-            <img class="img-circle img-responsive" src="/img/timeline/default.png" alt="">
+            <img class="img-circle img-responsive" src="img/timeline/technion.png" alt="" width="156" height="156" loading="lazy">
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>2011</h4>
+            </div>
+            <div class="timeline-body">
+              <p><strong>Ph.D. in Physical Organic Chemistry</strong> from Technion &ndash; Israel Institute of Technology</p>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-image">
+            <img class="img-circle img-responsive" src="img/timeline/openu.png" alt="" width="156" height="156" loading="lazy">
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>2011</h4>
+            </div>
+            <div class="timeline-body">
+              <p><strong>Certificate (comparable to B.A.) in Computer Science</strong> from The Open University of Israel</p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline-inverted">
+          <div class="timeline-image">
+            <img class="img-circle img-responsive" src="img/timeline/technion.png" alt="" width="156" height="156" loading="lazy">
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>2005</h4>
+            </div>
+            <div class="timeline-body">
+              <p><strong>B.A. in Chemistry</strong> from Technion &ndash; Israel Institute of Technology (<em>Cum Laude</em>)</p>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-image">
+            <img class="img-circle img-responsive" src="img/timeline/openu.png" alt="" width="156" height="156" loading="lazy">
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>2003</h4>
+            </div>
+            <div class="timeline-body">
+              <p><strong>Practical Engineer in the Electronics of Computer Systems</strong> from Israel Open University (<em>with honor</em>)</p>
+            </div>
+          </div>
+        </li>
+        <li class="timeline-inverted">
+          <div class="timeline-image">
+            <img class="img-circle img-responsive" src="img/timeline/default.png" alt="" width="156" height="156" loading="lazy">
           </div>
         </li>
       </ul>
+
     </div>
   </div>
 </section>
 
-<!-- Timeline End -->
-
-        
-      
-        
-      
-    
-      
-        
-      
-        
-      
-        
-          
-<!-- Contact Start -->
-
+<!-- Contact -->
 <section id="contact" class="container content-section text-center">
   <div class="row">
-    <div class="col-md-10 col-md-offset-1">
+    <div class="col">
 
-      <h2 id="contact">Contact</h2>
+      <h2>Contact</h2>
 
-<p>Drop me an email or connect on social networks!</p>
+      <p>Drop me an email or connect on social networks!</p>
 
-
-      
-        
-          
-            <p>
-            <script>
-              function join_at_email(user, domain){
-              return (user && domain)?(user + "@" + domain):"";
-              }
-              document.write('<a href="mailto:'
-              + join_at_email( "dennis", "sheberla.com" )
-              + '">'
-              + join_at_email( "dennis", "sheberla.com" )
-              + '</a>'
-              );
-              </script>
-            </p>
-        
-      
+      <p><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#101;&#110;&#110;&#105;&#115;&#64;&#115;&#104;&#101;&#98;&#101;&#114;&#108;&#97;&#46;&#99;&#111;&#109;">&#100;&#101;&#110;&#110;&#105;&#115;&#64;&#115;&#104;&#101;&#98;&#101;&#114;&#108;&#97;&#46;&#99;&#111;&#109;</a></p>
 
     </div>
   </div>
 </section>
 
-<!-- Contact End -->
-
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-
-    
- <!-- Footer Start -->
-
+<!-- Footer -->
 <footer>
 
-    
-<!-- Social Buttons Start -->
+  <ul class="list-inline social-buttons">
+    <li><a href="https://www.linkedin.com/in/sheberla" rel="me noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin fa-fw"></i></a></li>
+    <li><a href="https://scholar.google.com/citations?hl=en&amp;user=frZArLsAAAAJ" rel="me noopener noreferrer" aria-label="Google Scholar"><i class="ai ai-google-scholar ai-fw"></i></a></li>
+    <li><a href="https://www.researchgate.net/profile/Dennis_Sheberla" rel="me noopener noreferrer" aria-label="ResearchGate"><i class="ai ai-researchgate ai-fw"></i></a></li>
+    <li><a href="https://orcid.org/0000-0002-5239-9151" rel="me noopener noreferrer" aria-label="ORCID"><i class="ai ai-orcid ai-fw"></i></a></li>
+    <li><a href="https://x.com/dennissheberla" rel="me noopener noreferrer" aria-label="X"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+    <li><a href="https://github.com/dennissheberla" rel="me noopener noreferrer" aria-label="GitHub"><i class="fa fa-github fa-fw"></i></a></li>
+    <li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#101;&#110;&#110;&#105;&#115;&#64;&#115;&#104;&#101;&#98;&#101;&#114;&#108;&#97;&#46;&#99;&#111;&#109;" aria-label="Email"><i class="fa fa-envelope fa-fw"></i></a></li>
+  </ul>
 
-<ul class="list-inline social-buttons">
-  
-    <li><a href="https://www.linkedin.com/in/sheberla"><i class="fa fa-linkedin fa-fw"></i></a></li>
-  
-    <li><a href="https://scholar.google.com/citations?hl=en&user=frZArLsAAAAJ"><i class="ai ai-google-scholar ai-fw"></i></a></li>
-  
-    <li><a href="https://www.researchgate.net/profile/Dennis_Sheberla"><i class="ai ai-researchgate ai-fw"></i></a></li>
-  
-    <li><a href="https://orcid.org/0000-0002-5239-9151"><i class="ai ai-orcid ai-fw"></i></a></li>
-  
-    <li><a href="https://twitter.com/dennissheberla"><i class="fa fa-twitter fa-fw"></i></a></li>
-  
-    <li><a href="https://github.com/dennissheberla"><i class="fa fa-github fa-fw"></i></a></li>
-  
-    <li><a href="mailto:dennis@sheberla.com"><i class="fa fa-envelope fa-fw"></i></a></li>
-  
-</ul>
+  <p><br><br></p>
 
-<!-- Social Buttons End -->
-
-
-    <p><br><br></p>
-
-    <div class="container text-center">
-      <p>&copy; Dennis Sheberla 2016</p>
-    </div>
-    <p><br><br></p>
-    <div class="container text-center">
-      <p>Generated using <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/dennissheberla/personal-jekyll-denn">Personal Theme</a></p>
-    </div>
+  <div class="container text-center">
+    <p>&copy; Dennis Sheberla 2026</p>
+  </div>
+  <p><br><br></p>
+  <div class="container text-center">
+    <p>No cookies, no analytics, and nothing loaded from other websites.</p>
+  </div>
 </footer>
 
 <p><br><br><br><br><br><br></p>
 
-<!-- Footer End -->
-
-
-    
-<!-- Javascript Start -->
-
-<!-- jQuery -->
-<script src="/js/jquery-3.1.0.min.js"></script>
-
-<!-- Bootstrap Core JavaScript -->
-<script src="/js/bootstrap.min.js"></script>
-
-<!-- Plugin JavaScript -->
-<script src="/js/jquery.easing.1.3.min.js"></script>
-
-<!-- Custom Theme JavaScript -->
-<!--* Start Bootstrap - Grayscale Bootstrap Theme (http://startbootstrap.com)
-* Code licensed under the Apache License v2.0.
-* For details, see http://www.apache.org/licenses/LICENSE-2.0.-->
-<script>
-function toggleNavCollapse(){50<$(".navbar").offset().top?$(".navbar-fixed-top").addClass("top-nav-collapse"):$(".navbar-fixed-top").removeClass("top-nav-collapse");}
-$(document).ready(toggleNavCollapse);
-$(window).scroll(toggleNavCollapse);$(function(){$("a.page-scroll").bind("click",function(b){var a=$(this);$("html, body").stop().animate({scrollTop:$(a.attr("href")).offset().top-50},1500,"easeInOutExpo",function(){a.blur()});b.preventDefault()})});$(".navbar-collapse ul li a").click(function(){$(".navbar-toggle:visible").click()});
-</script>
-
-
-
-  <!-- Collapse navbar when navbar-brand is clicked -->
-
-  <script>
-  $(function(){$(".navbar-brand").click(function(){$(".collapse.in")&&$(".collapse.in").animate({height:"1px"},500,function(){$(".collapse.in").removeClass("in")})})});
-  </script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script>
-function addTohistory() {
-  if (!window.location.host.startsWith("127.0.0.1")) {
-    history.pushState({}, '', 'https://www.sheberla.com/');
-  }
-}
-</script>
-
-<!-- Gesture Navigation / Swipe Instruction Start -->
-
-
-  
-
-  
-
-  
-
-  
-
-<!-- Gesture Navigation / Swipe Instruction End -->
-
-
-
-<!-- Javascript End -->
-
-
-  </body>
+<script src="js/site.js"></script>
+</body>
 </html>
-
-<!-- Index Layout End -->

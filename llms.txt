@@ -1,0 +1,80 @@
+# Dennis Sheberla, PhD
+
+> Personal website of Dennis Sheberla: chemist and software engineer, co-founder and CTO of Kebotix (Cambridge, MA). Work covers applied AI for molecular design, self-driving laboratories, computational chemistry and conductive materials.
+
+This file is a plain-text copy of the single page at https://www.sheberla.com/ for language models and other tools. The page is the authoritative version.
+
+## About
+
+I am a chemist and software engineer, and the co-founder and CTO of Kebotix, where we build self-driving laboratories and AI systems for small-molecule design, drug discovery and materials science.
+
+For more than 20 years I have combined computational chemistry, experiment and software: from physical organic chemistry at the Technion, through conducting polymers and metal–organic frameworks at Weizmann and MIT, to generative models for molecules at Harvard.
+
+## Experience
+
+- 2017 – present: Co-founder and Chief Technology Officer, Kebotix, Cambridge, MA. Self-driving laboratories and AI products for molecular and materials discovery, including the ChemOS lab platform, the ReactionSage retrosynthesis platform and Coformer.ai.
+- 2016 – 2018: Postdoctoral Associate, Harvard University, with Prof. Alán Aspuru-Guzik. Generative models for drug-like molecules and high-throughput virtual screening.
+- 2013 – 2016: Postdoctoral Associate, Massachusetts Institute of Technology, with Prof. Mircea Dincă. Electrically conductive 2D metal–organic frameworks and the first supercapacitor to use a MOF in place of conductive carbon.
+- 2010 – 2013: Postdoctoral Fellow, Weizmann Institute of Science, with Prof. Michael Bendikov. Stable, conductive polyfuran films with electro-optical switching.
+- 2003 – 2010: Graduate and Undergraduate Research, Technion – Israel Institute of Technology, with Prof. Yitzhak Apeloig. Stable polysilyl radicals, studied with density functional theory, EPR and X-ray crystallography.
+
+## Publications
+
+- [DOI: 10.1177/24726303211053782](https://doi.org/10.1177/24726303211053782): Elder, S.; Klumpp-Thomas, C.; Yasgar, A.; Travers, J.; Frebert, S.; Wilson, K. M.; Zakharov, A. V.; Dahlin, J. L.; Kreisbeck, C.; Sheberla, D.; Sittampalam, G. S.; Godfrey, A. G.; Simeonov, A.; Michael, S. Cross-Platform Bayesian Optimization System for Autonomous Biological Assay Development SLAS Technology 2021, 26 (6), 579.
+- [DOI: 10.1063/1.5114789](https://doi.org/10.1063/1.5114789): Perkinson, C. F.; Tabor, D. P.; Einzinger, M.; Sheberla, D.; Utzat, H.; Lin, T.-A.; Congreve, D. N.; Bawendi, M. G.; Aspuru-Guzik, A.; Baldo, M. A. Discovery of blue singlet exciton fission molecules via a high-throughput virtual screening and experimental approach The Journal of Chemical Physics 2019, 151 (12).
+- [DOI: 10.1080/17460441.2019.1546690](https://doi.org/10.1080/17460441.2019.1546690): Saikin, S. K.; Kreisbeck, C.; Sheberla, D.; Becker, J. S.; Aspuru-Guzik, A. Closed-loop discovery platform integration is needed for artificial intelligence to make an impact in drug discovery Expert Opinion on Drug Discovery 2019, 14 (1), 1.
+- [DOI: 10.1038/s41578-018-0005-z](https://doi.org/10.1038/s41578-018-0005-z): Tabor, D. P.; Roch, L. M.; Saikin, S. K.; Kreisbeck, C.; Sheberla, D.; Montoya, J. H.; Dwaraknath, S.; Aykol, M.; Ortiz, C.; Tribukait, H.; Amador-Bedolla, C.; Brabec, C. J.; Maruyama, B.; Persson, K. A.; Aspuru-Guzik, A. Accelerating the discovery of materials for clean energy in the era of smart automation Nature Reviews Materials 2018, 3 (5), 5.
+- [DOI: 10.1021/acscentsci.7b00572](https://doi.org/10.1021/acscentsci.7b00572): Gómez-Bombarelli, R.; Wei, J. N.; Duvenaud, D.; Hernández-Lobato, J. M.; Sánchez-Lengeling, B.; Sheberla, D.; Aguilera-Iparraguirre, J.; Hirzel, T. D.; Adams, R. P.; Aspuru-Guzik, A. Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules ACS Central Science 2018, 4 (2), 268.
+- [DOI: 10.1016/j.joule.2017.07.018](https://doi.org/10.1016/j.joule.2017.07.018): Sun, L.; Liao, B.; Sheberla, D.; Kraemer, D.; Zhou, J.; Stach, E. A.; Zakharov, D.; Stavila, V.; Talin, A. A.; Ge, Y.; Allendorf, M. D.; Chen, G.; Léonard, F.; Dincă, M. A Microporous and Naturally Nanostructured Thermoelectric Metal–Organic Framework with Ultralow Thermal Conductivity Joule 2017, 1 (1), 168.
+- [DOI: 10.1038/nmat4766](https://doi.org/10.1038/nmat4766): Sheberla, D.; Bachman, J. C.; Elias, J. S.; Sun, C.-J.; Shao-Horn, Y.; Dincă, M. Conductive MOF electrodes for stable supercapacitors with high areal capacitance Nature Materials 2017, 16 (2), 220.
+- [DOI: 10.1021/jacs.6b09345](https://doi.org/10.1021/jacs.6b09345): Sun, L.; Park, S. S.; Sheberla, D.; Dincă, M. Measuring and Reporting Electrical Conductivity in Metal–Organic Frameworks: Cd2(TTFTB) as a Case Study Journal of the American Chemical Society 2016, 138 (44), 14772.
+- [DOI: 10.1038/ncomms10942](https://doi.org/10.1038/ncomms10942): Miner, E. M.; Fukushima, T.; Sheberla, D.; Sun, L.; Surendranath, Y.; Dincă, M. Electrochemical oxygen reduction catalysed by Ni3(hexaiminotriphenylene)2 Nature Communications 2016, 7, 10942.
+- [DOI: 10.1002/anie.201411854](https://doi.org/10.1002/anie.201411854): Campbell, M. G.; Sheberla, D.; Liu, S. F.; Swager, T. M.; Dincă, M. Cu3(hexaiminotriphenylene)2: An Electrically Conductive 2D Metal–Organic Framework for Chemiresistive Sensing Angewandte Chemie International Edition 2015, 54 (14), 4349.
+- [DOI: 10.1002/anie.201505805](https://doi.org/10.1002/anie.201505805): Kratish, Y.; Molev, G.; Kostenko, A.; Sheberla, D.; Tumanskii, B.; Botoshansky, M.; Shimada, S.; Bravo-Zhivotovskii, D.; Apeloig, Y. Activation of Homolytic Si–Zn and Si–Hg Bond Cleavage, Mediated by a Pt0 Complex, via Novel Pt–Zn and Pt–Hg Compounds Angewandte Chemie International Edition 2015, 54 (40), 11817.
+- [DOI: 10.1039/C4SC02664K](https://doi.org/10.1039/C4SC02664K): Sheberla, D.; Patra, S.; Wijsboom, Y. H.; Sharma, S.; Sheynin, Y.; Haj-Yahia, A.-E.; Barak, A. H.; Gidron, O.; Bendikov, M. Conducting polyfurans by electropolymerization of oligofurans Chemical Science 2015, 6 (1), 360.
+- [DOI: 10.1021/ja411842g](https://doi.org/10.1021/ja411842g): Jin, X.-H.; Sheberla, D.; Shimon, L. J. W.; Bendikov, M. Highly Coplanar Very Long Oligo(alkylfuran)s: A Conjugated System with Specific Head-To-Head Defect Journal of the American Chemical Society 2014, 136 (6), 2592.
+- [DOI: 10.1021/ja502765n](https://doi.org/10.1021/ja502765n): Sheberla, D.; Sun, L.; Blood-Forsythe, M. A.; Er, S.; Wade, C. R.; Brozek, C. K.; Aspuru-Guzik, A.; Dincă, M. High Electrical Conductivity in Ni3(2,3,6,7,10,11-hexaiminotriphenylene)2, a Semiconducting Metal–Organic Graphene Analogue Journal of the American Chemical Society 2014, 136 (25), 8859.
+- [DOI: 10.1002/pola.27321](https://doi.org/10.1002/pola.27321): Yuen, J. D.; Wang, M.; Fan, J.; Sheberla, D.; Kemei, M.; Banerji, N.; Scarongella, M.; Valouch, S.; Pho, T.; Kumar, R.; Chesnut, E. C.; Bendikov, M.; Wudl, F. Importance of unpaired electrons in organic electronics Journal of Polymer Science Part A: Polymer Chemistry 2014.
+- [DOI: 10.1039/C2CC18144D](https://doi.org/10.1039/C2CC18144D): Ferrón, C. C.; Delgado, M. C. R.; Gidron, O.; Sharma, S.; Sheberla, D.; Sheynin, Y.; Bendikov, M.; Navarrete, J. T. L.; Hernández, V. α-Oligofurans show a sizeable extent of π-conjugation as probed by Raman spectroscopy Chemical Communications 2012, 48 (53), 6732.
+- [DOI: 10.1039/C2CC30824J](https://doi.org/10.1039/C2CC30824J): Sheberla, D.; Patra, S.; Sharma, S.; Bendikov, T.; Sheynin, Y.; Bendikov, M. Controlling Pt nanoparticle formation through SePt interactions on the electrode surface Chemical Communications 2012, 48 (54), 6776.
+- [DOI: 10.1021/ja106594v](https://doi.org/10.1021/ja106594v): Zade, S. S.; Zamoshchik, N.; Reddy, A. R.; Fridman-Marueli, G.; Sheberla, D.; Bendikov, M. Products and Mechanism of Acene Dimerization. A Computational Study Journal of the American Chemical Society 2011, 133 (28), 10803.
+- [DOI: 10.1002/anie.201001024](https://doi.org/10.1002/anie.201001024): Dobrovetsky, R.; Zborovsky, L.; Sheberla, D.; Botoshansky, M.; Bravo-Zhivotovskii, D.; Apeloig, Y. Isolation of Silenolates (R3Si)2Si=C(OLi)Ad with a Doubly Bonded Silicon Atom Angewandte Chemie International Edition 2010, 49 (24), 4084.
+- [DOI: 10.1021/om100812b](https://doi.org/10.1021/om100812b): Sheberla, D.; Tumanskii, B.; Bravo-Zhivotovskii, D.; Molev, G.; Molev, V.; Lee, V. Y.; Takanashi, K.; Sekiguchi, A.; Apeloig, Y. Electronic Structure of Bis(silyl)carbon-, Bis(silyl)silicon-, and Bis(silyl)germanium-Centered Radicals (R3Si)2XE• (E = C, Si, Ge; X = H, Re(CO)5, F): EPR and DFT Studies Organometallics 2010, 29 (21), 5596.
+- [DOI: 10.1039/C0SC00143K](https://doi.org/10.1039/C0SC00143K): Sheberla, D.; Tumanskii, B.; Tomasik, A. C.; Mitra, A.; Hill, N. J.; West, R.; Apeloig, Y. Different electronic structure of phosphonyl radical adducts of N-heterocyclic carbenes, silylenes and germylenes: EPR spectroscopic study and DFT calculations Chemical Science 2010, 1 (2), 234.
+- [DOI: 10.1021/ja905097b](https://doi.org/10.1021/ja905097b): Molev, G.; Tumanskii, B.; Sheberla, D.; Botoshansky, M.; Bravo-Zhivotovskii, D.; Apeloig, Y. Isolable Photoreactive Polysilyl Radicals Journal of the American Chemical Society 2009, 131 (33), 11698.
+- [DOI: 10.1002/anie.200702297](https://doi.org/10.1002/anie.200702297): Tumanskii, B.; Sheberla, D.; Molev, G.; Apeloig, Y. Dual Character of Arduengo Carbene–Radical Adducts: Addition versus Coordination Product Angewandte Chemie International Edition 2007, 46 (39), 7408.
+
+## Granted patents
+
+- [US 12,757,631 B2](https://patents.google.com/patent/US12757631B2/en): Saykin, S.; Campbell, V.; Duhovic, S.; Wheeler, D. L.; Ryan, K.; Eldo, S. J.; Ricke, N. D. P.; Hu, Z.; Sheberla, D.; McDavid, J. Pyrazole compounds for organic light emitting diodes and other applications US Patent 2026.
+- [US 12,486,447 B2](https://patents.google.com/patent/US12486447B2/en): Sheberla, D.; Duhovic, S.; Eldo, S. J.; Ricke, N. D. P.; Masse, N. Y.; Saykin, S.; Dimitrov, T. Systems and methods for electrochromic molecules US Patent 2025.
+- [US 11,608,350 B2](https://patents.google.com/patent/US11608350B2/en): Dincă, M.; Sheberla, D.; Sun, L.; Wade, C. R.; Campbell, M. G. Compositions and methods comprising conductive metal organic frameworks and uses thereof US Patent 2023.
+- [US 10,822,364 B2](https://patents.google.com/patent/US10822364B2/en): Dincă, M.; Sheberla, D.; Sun, L.; Wade, C. R.; Campbell, M. G. Compositions and methods comprising conductive metal organic frameworks and uses thereof US Patent 2020.
+- [US 10,174,063 B2](https://patents.google.com/patent/US10174063B2/en): Dincă, M.; Sheberla, D.; Sun, L.; Wade, C. R.; Campbell, M. G. Compositions and methods comprising conductive metal organic frameworks and uses thereof US Patent 2019.
+
+## Patent applications
+
+- [US 2026/0265528 A1](https://patents.google.com/patent/US20260265528A1/en): Ferguson, J. T.; Saykin, S.; Sheberla, D.; Duhovic, S.; Kupgan, G.; Campbell, V.; Giustra, Z. X.; Eldo, S. J.; Wheeler, D. L. Pigments and related methods US Patent Application 2026.
+- [US 2025/0294957 A1](https://patents.google.com/patent/US20250294957A1/en): Saykin, S.; Campbell, V.; Duhovic, S.; Wheeler, D. L.; Ryan, K.; Eldo, S. J.; Ricke, N. D. P.; Hu, Z.; Sheberla, D.; McDavid, J. Emitting materials for electroluminescent devices and other applications US Patent Application 2025.
+- [US 2025/0061979 A1](https://patents.google.com/patent/US20250061979A1/en): Sheberla, D.; Ryan, K. Predicting molecule properties using graph neural network US Patent Application 2025.
+- [US 2025/0059387 A1](https://patents.google.com/patent/US20250059387A1/en): Saykin, S.; Campbell, V.; Duhovic, S.; Wheeler, D. L.; Ryan, K.; Eldo, S. J.; Ricke, N. D. P.; Hu, Z.; Sheberla, D.; McDavid, J.; Dimitrov, T.; Mulholland, B.; Giustra, Z. X.; Kupgan, G. Organic colorants, including pigments and dyes, for plastics, inks, paints, coatings, and other applications US Patent Application 2025.
+- [US 2025/0045290 A1](https://patents.google.com/patent/US20250045290A1/en): Sheberla, D.; Xu, H. Techniques for combined data and execution driven pipeline US Patent Application 2025.
+- [US 2022/0403229 A1](https://patents.google.com/patent/US20220403229A1/en): Sheberla, D.; Duhovic, S.; Eldo, S. J.; Ricke, N. D. P.; Masse, N. Y.; Saykin, S.; Dimitrov, T. Electronic control of transmittance of visible and near-infrared radiation US Patent Application 2022.
+- [US 2022/0230712 A1](https://patents.google.com/patent/US20220230712A1/en): Sheberla, D.; Kreisbeck, C.; Ryan, K.; Nyshadham, C.; Xu, H. Systems and methods for template-free reaction predictions US Patent Application 2022.
+
+## Education
+
+- 2022: Executive MBA from Quantic School of Business and Technology (with honors)
+- 2011: Ph.D. in Physical Organic Chemistry from Technion – Israel Institute of Technology
+- 2011: Certificate (comparable to B.A.) in Computer Science from The Open University of Israel
+- 2005: B.A. in Chemistry from Technion – Israel Institute of Technology (Cum Laude)
+- 2003: Practical Engineer in the Electronics of Computer Systems from Israel Open University (with honor)
+
+## Contact and profiles
+
+- [LinkedIn](https://www.linkedin.com/in/sheberla)
+- [Google Scholar](https://scholar.google.com/citations?user=frZArLsAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-5239-9151)
+- [ResearchGate](https://www.researchgate.net/profile/Dennis_Sheberla)
+- [GitHub](https://github.com/dennissheberla)
+- [X](https://x.com/dennissheberla)

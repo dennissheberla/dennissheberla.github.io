@@ -1,0 +1,4 @@
+/* Used only when scripts are off: solid menu bar with the links always shown. */
+.navbar { padding: 0; background: #000; border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
+.navbar-toggle { display: none; }
+.navbar-collapse { display: block; }
