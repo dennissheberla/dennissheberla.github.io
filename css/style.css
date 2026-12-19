@@ -312,6 +312,3 @@ a:focus-visible, button:focus-visible { outline: 2px solid #00cdff; outline-offs
 @media (hover: hover) and (pointer: fine) {
   .intro { background-attachment: fixed; background-position: center center; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .intro { background-attachment: scroll; background-position: bottom center; }
-}
