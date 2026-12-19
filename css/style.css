@@ -312,3 +312,22 @@ a:focus-visible, button:focus-visible { outline: 2px solid #00cdff; outline-offs
 @media (hover: hover) and (pointer: fine) {
   .intro { background-attachment: fixed; background-position: center center; }
 }
+
+/* ---------- Section bands ----------
+   Every other section sits on a slightly lighter shade so the sections read apart.
+   The band runs the full width of the window and reaches half-way into the gap
+   above the next section; spacing and layout are unchanged. */
+:root { --section-gap: 100px; --band: #141414; }
+@media (min-width: 767px) { :root { --section-gap: 125px; } }
+#experience, #patents, #contact {
+  background: var(--band);
+  box-shadow: 0 0 0 100vmax var(--band);
+  clip-path: inset(0 -100vmax calc(-1 * var(--section-gap)) -100vmax);
+}
+#contact { clip-path: inset(0 -100vmax 0 -100vmax); }
+footer { background: var(--band); }
+@media print {
+  #experience, #patents, #contact, footer { background: none; box-shadow: none; clip-path: none; }
+}
+/* The empty space under the footer keeps the footer's shade. */
+footer + p { margin: 0; padding-bottom: 35px; background: var(--band); }
